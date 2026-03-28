@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="to.css">
+    <title>smart-life-dashboard</title>
+</head>
+<body>
+ 
+  <header id="header">
+    <a href="#" class="logo">Flow</a>
+    <ul>
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Theme</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+  </header>
+  <h1>hello, user</h1>
+  <h2 id="greet"></h2>
+<div class="cards">
+  <div class="card">
+  <h3>To Do</h3>
+
+  <div class="todo-input">
+    <input type="text" id="taskInput" placeholder="Add a task..." />
+    <button onclick="addTask()">+</button>
+  </div>
+  <ul id="taskList"></ul>
+  </div>
+
+  <div class="card" id="pomodoroCard">
+  <h3>Pomodoro Timer</h3>
+  <div id="timerDisplay">25:00</div>
+
+  <div class="pomodoro-buttons">
+    <button id="startBtn">Start</button>
+    <button id="stopBtn">Stop</button>
+    <button id="resetBtn">Reset</button>
+  </div>
+  <div id="status">Work</div>
+</div>
+
+  <div class="card">
+  <h3>Analytics</h3>
+  <div>🍅 Pomodoros: <span id="pomo">0</span></div>
+  <div>⏱️ Focus Time: <span id="focus">0</span> min</div>
+  <div>🔥 Streak: <span id="streak">0</span></div>
+</div>
+  <div class="card"><h3>Weather and Quotes</h3>
+  <div id="weather">Loading weather...</div>
+  <br>
+  <div id="quote">Loading quote...</div>
+  </div>
+</div>
+<script src="to.js"></script>
+</body>
+</html>
